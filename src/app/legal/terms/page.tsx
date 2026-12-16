@@ -2,7 +2,7 @@ import PolicyShell from "@/components/PolicyShell";
 
 export default function TermsPage() {
   return (
-    <PolicyShell title="Terms and Conditions" updated="October 1, 2026">
+    <PolicyShell title="Terms and Conditions" updated="December 16, 2026">
       <p>
         <strong>
           &ldquo;MeTubez&rdquo; Mobile Application and Related Services
@@ -230,6 +230,18 @@ export default function TermsPage() {
         identified above, shall be elaborated further in the Company&apos;s
         Community Guidelines, to be published concurrently with or shortly
         after these Terms.
+      </p>
+      <p>
+        <strong>
+          Zero Tolerance for Objectionable Content and Abusive Users:
+        </strong>{" "}
+        By creating an Account or using the Platform, you agree that the
+        Company has no tolerance for objectionable content or abusive users.
+        You must not post Content that is sexually explicit, hateful, violent,
+        harassing, exploitative of children or otherwise unlawful, or abuse any
+        other user. The Company will review reports within 24 hours, remove
+        violating Content, and suspend or permanently terminate the Accounts
+        responsible, with or without prior notice.
       </p>
 
       <h2>8. Content Moderation, Reporting, and Grievance Redressal</h2>

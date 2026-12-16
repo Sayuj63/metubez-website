@@ -2,10 +2,20 @@ import PolicyShell from "@/components/PolicyShell";
 
 export default function CommunityPage() {
   return (
-    <PolicyShell title="Community Guidelines" updated="September 2026">
+    <PolicyShell title="Community Guidelines" updated="December 2026">
       <p>
         MeTubez is a platform for India&apos;s creators. These guidelines help keep
         our community safe, respectful, and authentic.
+      </p>
+      <h2>Zero Tolerance Policy</h2>
+      <p>
+        MeTubez has zero tolerance for objectionable content and abusive users.
+        Content that is sexually explicit, hateful, violent, harassing,
+        exploitative of children or otherwise unlawful is strictly prohibited.
+        Report it using the in-app report button or at{" "}
+        <a href="mailto:grievance@metubez.com">grievance@metubez.com</a>. We
+        review reports within 24 hours, remove violating content, and suspend
+        or permanently ban the users responsible.
       </p>
       <h2>Content standards</h2>
       <p>
