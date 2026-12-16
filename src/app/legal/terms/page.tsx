@@ -35,6 +35,17 @@ export default function TermsPage() {
         not access or use the Platform.
       </p>
 
+      <h2>Zero Tolerance for Objectionable Content and Abusive Users</h2>
+      <p>
+        By creating an Account or using the Platform, you agree that the
+        Company has no tolerance for objectionable content or abusive users.
+        You must not post Content that is sexually explicit, hateful, violent,
+        harassing, exploitative of children or otherwise unlawful, or abuse any
+        other user. The Company will review reports within 24 hours, remove
+        violating Content, and suspend or permanently terminate the Accounts
+        responsible, with or without prior notice.
+      </p>
+
       <h2>1. Definitions</h2>
       <ul>
         <li>
@@ -230,18 +241,6 @@ export default function TermsPage() {
         identified above, shall be elaborated further in the Company&apos;s
         Community Guidelines, to be published concurrently with or shortly
         after these Terms.
-      </p>
-      <p>
-        <strong>
-          Zero Tolerance for Objectionable Content and Abusive Users:
-        </strong>{" "}
-        By creating an Account or using the Platform, you agree that the
-        Company has no tolerance for objectionable content or abusive users.
-        You must not post Content that is sexually explicit, hateful, violent,
-        harassing, exploitative of children or otherwise unlawful, or abuse any
-        other user. The Company will review reports within 24 hours, remove
-        violating Content, and suspend or permanently terminate the Accounts
-        responsible, with or without prior notice.
       </p>
 
       <h2>8. Content Moderation, Reporting, and Grievance Redressal</h2>
