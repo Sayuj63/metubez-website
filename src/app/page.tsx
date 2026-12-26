@@ -3,6 +3,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FeatureGrid from "@/components/FeatureGrid";
+import TrendingBanner from "@/components/TrendingBanner";
 import { getT } from "@/i18n/server";
 
 const testimonials = [
@@ -162,18 +163,7 @@ export default async function Home() {
           </div>
         </section>
 
-        {/* Full-width creator showcase */}
-        <section className="border-t border-[#eee] overflow-hidden bg-[#f8faf8]">
-          <div className="relative w-full aspect-[7/3]">
-            <Image
-              src="/banners/home-india-full-frame.jpg"
-              alt="India, in full frame: creators from across India on MeTubez"
-              fill
-              sizes="100vw"
-              className="object-cover object-center"
-            />
-          </div>
-        </section>
+        <TrendingBanner />
 
         {/* Why MeTubez — animated feature grid */}
         <section className="relative overflow-hidden border-t border-[#eee] bg-[radial-gradient(120%_120%_at_50%_-20%,#f1faf3_0%,#ffffff_55%)]">
